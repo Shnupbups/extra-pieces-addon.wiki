@@ -1,4 +1,4 @@
-Pressure Plates, much like the ones that exist in vanilla, can be used to activate redstone based on entities standing on them.
+Pressure Plates, much like [the ones that exist in vanilla](https://minecraft.gamepedia.com/Pressure_Plate), can be used to activate redstone based on entities standing on them.
 
 Different [materials](https://minecraft.gamepedia.com/Materials) of pressure plates react to different types of entities. Here's a list.
 
