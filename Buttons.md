@@ -1,4 +1,4 @@
-Buttons, much like the ones that exist in vanilla, can be used to activate redstone when right clicked.
+Buttons, much like [the ones that exist in vanilla](https://minecraft.gamepedia.com/Button), can be used to activate redstone when right clicked.
 
 While vanilla wooden buttons can also be triggered by arrows, this is not the case with Extra Pieces Addon buttons.
 
